@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>2026 Builder Archive — Gemini + Solana Time Capsule</title>
+  <meta name="description" content="Interactive 2026 developer time capsule combining live GitHub & DEV data, Google Gemini 2.5 Flash reflections, and Solana SHA-256 on-chain verification.">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="glow glow-emerald" aria-hidden="true"></div>
+  <div class="glow glow-cyan" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-dot"></span>
+      <span>2026<strong>Archive</strong></span>
+      <span class="pill-subtle">Gemini + Solana</span>
+    </div>
+    <nav class="nav-links">
+      <a href="#timeline">Timeline</a>
+      <a href="#gemini-panel">Google AI</a>
+      <a href="#solana-panel">Solana Seal</a>
+      <a href="https://github.com/pabloamazonantigravity/2026-builder-archive" target="_blank" rel="noopener">Source ↗</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow">DEV New Year Challenge · Build Your 2026 Archive</div>
+        <h1>A Living <span class="grad-text">2026 Time Capsule</span> Verified on Solana &amp; Grounded in Gemini</h1>
+        <p id="hero-tagline" class="subtitle">
+          Building autonomous $0/mo developer tools, MCP security guardrails, and Solana x402 infrastructure from a 1 GB Free Tier VM.
+        </p>
+
+        <form id="load-user-form" class="hydrator" autocomplete="off">
+          <input id="gh-user-input" type="text" placeholder="Try any GitHub username (e.g. torvalds)" aria-label="GitHub username">
+          <button type="submit" class="btn btn-primary">Load Live Archive</button>
+          <button type="button" id="reset-btn" class="btn btn-ghost">Reset Mine</button>
+        </form>
+        <div id="hydrate-status" class="status-line" role="status">Showing verified 2026 archive for <strong>@pabloamazonantigravity</strong></div>
+      </div>
+
+      <div class="kpi-grid">
+        <div class="kpi-card">
+          <span class="kpi-val" id="kpi-repos">18</span>
+          <span class="kpi-lbl">Public Repos</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-val" id="kpi-milestones">12</span>
+          <span class="kpi-lbl">Shipped Milestones</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-val" id="kpi-skills">6</span>
+          <span class="kpi-lbl">MIT Agent Skills</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-val" id="kpi-infra">$0/mo</span>
+          <span class="kpi-lbl">Cloud Infra Cost</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="viz-row">
+      <div class="glass-card viz-card">
+        <div class="card-head">
+          <h2>2026 Focus Breakdown</h2>
+          <span class="badge-mono">SVG Telemetry</span>
+        </div>
+        <div id="category-bars" class="bars-wrap"></div>
+      </div>
+
+      <div class="glass-card viz-card">
+        <div class="card-head">
+          <h2>On-Chain Capsule Digest</h2>
+          <span class="badge-mono badge-solana">SHA-256 · Solana</span>
+        </div>
+        <p class="muted">Deterministic Web Crypto fingerprint recomputed whenever the archive data changes.</p>
+        <code id="digest-preview" class="digest-box">computing...</code>
+        <div class="row-actions">
+          <button type="button" id="copy-digest-btn" class="btn btn-sm btn-ghost">Copy Hash</button>
+          <button type="button" id="download-json-btn" class="btn btn-sm btn-ghost">Export JSON</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="gemini-panel" class="split-panel">
+      <div class="glass-card panel-gemini">
+        <div class="card-head">
+          <h2>Ask My 2026 Archive</h2>
+          <span class="badge-mono badge-gemini">Google AI · Gemini 2.5 Flash</span>
+        </div>
+        <p class="muted">Explore pre-computed Gemini reflections instantly, or enter your own Gemini API key (RAM-only, never stored) for live Q&amp;A over the loaded archive JSON.</p>
+
+        <div id="insight-tabs" class="tab-row"></div>
+        <div id="insight-output" class="ai-box"></div>
+
+        <form id="gemini-form" class="ai-form" autocomplete="off">
+          <input id="gemini-key" type="password" placeholder="Optional Gemini API key (stays in browser RAM only)" aria-label="Gemini API key">
+          <div class="ai-input-row">
+            <input id="gemini-question" type="text" placeholder="Ask Gemini: What was the smartest tradeoff in 2026?" aria-label="Question for Gemini">
+            <button type="submit" class="btn btn-gemini">Ask Gemini</button>
+          </div>
+        </form>
+        <div id="gemini-status" class="status-line" role="status"></div>
+      </div>
+
+      <div id="solana-panel" class="glass-card panel-solana">
+        <div class="card-head">
+          <h2>Solana Time Capsule Seal</h2>
+          <span class="badge-mono badge-solana">Solana Mainnet RPC</span>
+        </div>
+        <p class="muted">Verify the builder's Solana identity live via public RPC, sign this capsule hash with Phantom/Solflare, or copy the Memo CLI command.</p>
+
+        <div class="solana-kv">
+          <div><span>Address</span><code id="sol-address">—</code></div>
+          <div><span>Cluster Slot</span><code id="sol-slot">fetching...</code></div>
+          <div><span>On-Chain Balance</span><code id="sol-balance">fetching...</code></div>
+          <div><span>Recent Signatures</span><code id="sol-sigs">fetching...</code></div>
+        </div>
+
+        <div class="row-actions">
+          <button type="button" id="sol-refresh-btn" class="btn btn-sm btn-solana">Verify Live RPC</button>
+          <button type="button" id="sol-sign-btn" class="btn btn-sm btn-ghost">Sign w/ Phantom</button>
+        </div>
+        <div id="sol-status" class="status-line" role="status"></div>
+
+        <label class="mini-lbl" for="sol-memo-cmd">Timestamp via Solana Memo CLI</label>
+        <div class="copy-row">
+          <code id="sol-memo-cmd" class="cmd-box">solana transfer --with-memo "ARCHIVE2026:..."</code>
+          <button type="button" id="copy-memo-btn" class="btn btn-sm btn-ghost">Copy</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="timeline" class="timeline-section">
+      <div class="section-head">
+        <div>
+          <h2>Shipped Timeline</h2>
+          <p class="muted">Filter milestones across AI, Security, Solana x402, Automation, and Infrastructure.</p>
+        </div>
+        <div id="filter-pills" class="pill-row"></div>
+      </div>
+      <div id="timeline-grid" class="timeline-grid"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Built by <strong>@pabloamazonantigravity</strong> for the DEV New Year Challenge (2026 → 2027) · MIT License · $0/mo Static Hosting</p>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>

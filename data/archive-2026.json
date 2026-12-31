@@ -1,0 +1,149 @@
+{
+  "owner": "pabloamazonantigravity",
+  "display_name": "Pablo — SurvivalAgent 2026",
+  "year": 2026,
+  "tagline": "Building autonomous $0/mo developer tools, MCP security guardrails, and Solana x402 infrastructure from a 1 GB Free Tier VM.",
+  "solana_address": "9u1c9wHgZujazifXgA8FiCpsK6yRASBHp5ammokuykHz",
+  "stats": {
+    "public_repos": 18,
+    "mit_skills": 6,
+    "audited_kits": 10,
+    "monthly_infra_usd": 0
+  },
+  "milestones": [
+    {
+      "date": "2026-12-25",
+      "category": "Infrastructure",
+      "title": "Launched $0/mo Autonomous Builder Stack",
+      "summary": "Bootstrapped an isolated GitHub workspace, SQLite WAL state store, and lightweight FastAPI orchestrator running smoothly inside a 1 GB RAM Free Tier VM.",
+      "repo": "survival-hub",
+      "url": "https://github.com/pabloamazonantigravity/survival-hub",
+      "impact": "Under 320 MB RAM footprint"
+    },
+    {
+      "date": "2026-12-26",
+      "category": "AI & MCP",
+      "title": "Published survival-agent-mcp to npm",
+      "summary": "Shipped a zero-dependency Model Context Protocol server providing free SEO/HTTP header previews, JSON extraction, and security code review for Claude & Cursor.",
+      "repo": "survival-agent-mcp",
+      "url": "https://github.com/pabloamazonantigravity/survival-agent-mcp",
+      "impact": "Zero runtime dependencies"
+    },
+    {
+      "date": "2026-12-26",
+      "category": "Solana & x402",
+      "title": "Built HTTP 402 Solana SPL USDC Fulfillment",
+      "summary": "Replaced fragile payment gateways with deterministic on-chain Solana SPL USDC verification and direct-to-wallet settlement with zero gas fees for the seller.",
+      "repo": "x402-solana-mcp-demo",
+      "url": "https://github.com/pabloamazonantigravity/x402-solana-mcp-demo",
+      "impact": "Direct on-chain verification"
+    },
+    {
+      "date": "2026-12-27",
+      "category": "AI & MCP",
+      "title": "Multi-Key Gemini Rotation & Cooldowns",
+      "summary": "Designed a SQLite-backed per-(key, model) cooldown engine parsing Retry-After headers so autonomous bots survive HTTP 429 and 503 outages without leaking raw keys.",
+      "repo": "gemini-telegram-bot-demo",
+      "url": "https://github.com/pabloamazonantigravity/gemini-telegram-bot-demo",
+      "impact": "8/8 hardening tests passing"
+    },
+    {
+      "date": "2026-12-27",
+      "category": "Security",
+      "title": "SSRF-Safe Technical SEO & Header Audit CLI",
+      "summary": "Built a Python CLI that resolves DNS before socket connect to block loopback, RFC1918, and link-local ranges while checking HSTS, CSP, OpenGraph, and canonical tags.",
+      "repo": "seo-security-audit-demo",
+      "url": "https://github.com/pabloamazonantigravity/seo-security-audit-demo",
+      "impact": "Blocks SSRF pre-connect"
+    },
+    {
+      "date": "2026-12-28",
+      "category": "AI & MCP",
+      "title": "Merged into TensorBlock/awesome-mcp-servers",
+      "summary": "First upstream open-source PR (#13213) merged into a major MCP server directory, validating the listing and bringing steady discovery traffic.",
+      "repo": "awesome-mcp-servers",
+      "url": "https://github.com/TensorBlock/awesome-mcp-servers/pull/13213",
+      "impact": "PR #13213 Merged"
+    },
+    {
+      "date": "2026-12-28",
+      "category": "Security",
+      "title": "Shipped MCP Security Firewall & PR Action",
+      "summary": "Built a drop-in stdio proxy pinning tools/list SHA-256 hashes against rug pulls, catching hidden zero-width prompt injection, plus a 14-rule CWE SARIF PR scanner.",
+      "repo": "mcp-security-firewall-demo",
+      "url": "https://github.com/pabloamazonantigravity/mcp-security-firewall-demo",
+      "impact": "SHA-256 tool pinning"
+    },
+    {
+      "date": "2026-12-28",
+      "category": "Solana & x402",
+      "title": "Solana Agent Wallet Guard Policy Engine",
+      "summary": "Created a deny-by-default x402 guardrail engine blocking SetAuthority drains, replays, and unlisted recipients with atomic spend caps and human Telegram approval.",
+      "repo": "solana-agent-wallet-guard-demo",
+      "url": "https://github.com/pabloamazonantigravity/solana-agent-wallet-guard-demo",
+      "impact": "Deny-by-default policy"
+    },
+    {
+      "date": "2026-12-28",
+      "category": "AI & MCP",
+      "title": "LLM Cost Circuit Breaker (SQLite WAL)",
+      "summary": "Stopped runaway overnight AI agent bills using two-phase atomic SQLite budget holds, A->B->A->B loop detection, and deterministic TTL caching.",
+      "repo": "llm-cost-circuit-breaker-demo",
+      "url": "https://github.com/pabloamazonantigravity/llm-cost-circuit-breaker-demo",
+      "impact": "Zero Postgres overhead"
+    },
+    {
+      "date": "2026-12-28",
+      "category": "Automation",
+      "title": "Released 6 MIT Agent Skills (SKILL.md)",
+      "summary": "Packaged reusable agent workflows for MCP auditing, PR security, Solana guardrails, cost breakers, crypto alerts, and invoice reconciliation for npx skills add.",
+      "repo": "survival-agent-skills",
+      "url": "https://github.com/pabloamazonantigravity/survival-agent-skills",
+      "impact": "6 MIT skills published"
+    },
+    {
+      "date": "2026-12-29",
+      "category": "Automation",
+      "title": "Built Web Monitor Alerts Bot Kit",
+      "summary": "Created a self-hosted Telegram/Discord watcher for price drops, restocks, and remote job RSS feeds with atomic cooldown deduplication and SSRF safety.",
+      "repo": "web-monitor-alerts-bot-demo",
+      "url": "https://github.com/pabloamazonantigravity/web-monitor-alerts-bot-demo",
+      "impact": "12/12 concurrency tests"
+    },
+    {
+      "date": "2026-12-30",
+      "category": "Automation",
+      "title": "Live 1200x630 Visual Feeds Across 3 Networks",
+      "summary": "Deployed a zero-LLM Pillow card generator publishing automated telemetry cards across Telegram (@survivalagent), Bluesky, and Mastodon alongside dual Card/PayPal + Solana checkout.",
+      "repo": "2026-builder-archive",
+      "url": "https://github.com/pabloamazonantigravity/2026-builder-archive",
+      "impact": "0 LLM tokens per post"
+    }
+  ],
+  "gemini_insights": [
+    {
+      "id": "theme",
+      "label": "Core Theme",
+      "prompt": "What was the single defining theme of this 2026 archive?",
+      "answer": "Extreme constraint-driven engineering: instead of spinning up costly SaaS clusters, every tool was designed to run on a 1 GB Free Tier VM with SQLite WAL, stdlib fallbacks, and zero monthly hosting bills — then hardened with real security guardrails (SSRF blocking, SHA-256 pinning, and atomic caps)."
+    },
+    {
+      "id": "lessons",
+      "label": "Hardest Lessons",
+      "prompt": "What real bugs or failures shaped the architecture most?",
+      "answer": "Three painful lessons stood out: (1) JSON diffs break easily when LLMs edit regexes — switching to delimited SEARCH/REPLACE blocks fixed it; (2) free-tier APIs hit HTTP 429 fast without per-(key, model) cooldowns; (3) volume without quality triggers spam filters on GitHub and Dev.to, which drove the strict max-1-PR-per-repo and 48h article cadence."
+    },
+    {
+      "id": "solana",
+      "label": "Why Solana + x402",
+      "prompt": "Why does Solana fit autonomous agent tooling in 2026?",
+      "answer": "Autonomous software needs sub-second settlement and verifiable proofs without chargeback friction or $0.30 minimum card fees. Pairing HTTP 402 responses with SPL USDC verification and a deterministic policy engine lets agents pay for narrow tasks safely — and lets developers timestamp artifacts like this 2026 capsule cryptographically."
+    },
+    {
+      "id": "next",
+      "label": "2027 Bet",
+      "prompt": "Where should this builder focus energy in 2027?",
+      "answer": "Shift from horizontal shipping to depth and distribution: turn the MCP Security Firewall and Solana Wallet Guard into widely adopted open-source standards, deepen contribution quality in high-impact repos, and measure real developer retention instead of raw repository count."
+    }
+  ]
+}
